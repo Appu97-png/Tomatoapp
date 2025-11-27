@@ -1,0 +1,46 @@
+.history-item {
+  background: #0cdf8b; /* Light blue background */
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0, 123, 255, 0.2); /* subtle blue shadow */
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #03396c; /* Dark blue text */
+}
+
+.history-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3); /* slightly stronger shadow on hover */
+}
+
+/* Optional: update history image border */
+.history-image {
+  border: 2px solid #66b2ff; /* light blue border */
+}
+
+/* Optional: update other interactive cards (feature-card, scanner-option, etc.) */
+.feature-card {
+  background: #e6f2ff; /* light blue */
+  color: #03396c; 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+.scanner-option {
+  border: 2px dashed #66b2ff;
+  background-color: #f0f8ff;
+}
+
+.scanner-option:hover {
+  border-color: #3399ff;
+  background-color: #e5e9ec;
+}
+
+.scanner-option.active {
+  border-color: #3399ff;
+  background-color: hsl(204, 19%, 95%);
+}
